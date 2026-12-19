@@ -1,0 +1,707 @@
+[
+  {
+    "name": "Busia",
+    "phrase": "Busia",
+    "expected": true,
+    "general": {
+      "result": [
+        {
+          "conf": 0.450361,
+          "end": 0.75,
+          "start": 0.24,
+          "word": "usa"
+        }
+      ],
+      "text": "usa"
+    },
+    "focused": {
+      "result": [
+        {
+          "conf": 0.578898,
+          "end": 0.75,
+          "start": 0.21,
+          "word": "busza"
+        }
+      ],
+      "text": "busza"
+    },
+    "span": 1605,
+    "soundFrames": 5
+  },
+  {
+    "name": "Busia",
+    "phrase": "Busiu",
+    "expected": true,
+    "general": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 2.355625,
+          "start": 1.845625,
+          "word": "usług"
+        }
+      ],
+      "text": "usług"
+    },
+    "focused": {
+      "result": [
+        {
+          "conf": 0.755691,
+          "end": 2.145625,
+          "start": 1.815625,
+          "word": "busza"
+        }
+      ],
+      "text": "busza"
+    },
+    "span": 1593,
+    "soundFrames": 5
+  },
+  {
+    "name": "Busia",
+    "phrase": "Buzia",
+    "expected": true,
+    "general": {
+      "result": [
+        {
+          "conf": 0.438698,
+          "end": 3.919438,
+          "start": 3.409438,
+          "word": "burza"
+        }
+      ],
+      "text": "burza"
+    },
+    "focused": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 3.919438,
+          "start": 3.409438,
+          "word": "buzia"
+        }
+      ],
+      "text": "buzia"
+    },
+    "span": 1601,
+    "soundFrames": 5
+  },
+  {
+    "name": "Busia",
+    "phrase": "Hej Busia",
+    "expected": true,
+    "general": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 5.340625,
+          "start": 5.010625,
+          "word": "hej"
+        },
+        {
+          "conf": 0.320512,
+          "end": 5.880625,
+          "start": 5.340625,
+          "word": "busha"
+        }
+      ],
+      "text": "hej busha"
+    },
+    "focused": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 5.340625,
+          "start": 5.010625,
+          "word": "hej"
+        },
+        {
+          "conf": 0.845821,
+          "end": 5.880625,
+          "start": 5.340625,
+          "word": "busza"
+        }
+      ],
+      "text": "hej busza"
+    },
+    "span": 1945,
+    "soundFrames": 5
+  },
+  {
+    "name": "Busia",
+    "phrase": "Kasia",
+    "expected": false,
+    "general": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 7.49575,
+          "start": 6.98575,
+          "word": "kasia"
+        }
+      ],
+      "text": "kasia"
+    },
+    "focused": {
+      "result": [
+        {
+          "conf": 0.564871,
+          "end": 7.55575,
+          "start": 7.07575,
+          "word": "bozia"
+        }
+      ],
+      "text": "bozia"
+    },
+    "span": 1670,
+    "soundFrames": 5
+  },
+  {
+    "name": "Busia",
+    "phrase": "Basia",
+    "expected": false,
+    "general": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 9.166187,
+          "start": 8.626187,
+          "word": "asia"
+        }
+      ],
+      "text": "asia"
+    },
+    "focused": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 9.166187,
+          "start": 8.626187,
+          "word": "bozia"
+        }
+      ],
+      "text": "bozia"
+    },
+    "span": 1616,
+    "soundFrames": 5
+  },
+  {
+    "name": "Busia",
+    "phrase": "USA",
+    "expected": false,
+    "general": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 10.693125,
+          "start": 10.213125,
+          "word": "usa"
+        }
+      ],
+      "text": "usa"
+    },
+    "focused": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 10.693125,
+          "start": 10.213125,
+          "word": "busza"
+        }
+      ],
+      "text": "busza"
+    },
+    "span": 1530,
+    "soundFrames": 5
+  },
+  {
+    "name": "Busia",
+    "phrase": "usług",
+    "expected": false,
+    "general": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 12.284062,
+          "start": 11.744062,
+          "word": "usług"
+        }
+      ],
+      "text": "usług"
+    },
+    "focused": {
+      "text": ""
+    },
+    "span": 1627,
+    "soundFrames": 5
+  },
+  {
+    "name": "Busia",
+    "phrase": "burza",
+    "expected": false,
+    "general": {
+      "result": [
+        {
+          "conf": 0.702255,
+          "end": 13.8815,
+          "start": 13.4015,
+          "word": "burza"
+        }
+      ],
+      "text": "burza"
+    },
+    "focused": {
+      "result": [
+        {
+          "conf": 0.648538,
+          "end": 13.8815,
+          "start": 13.4015,
+          "word": "busza"
+        }
+      ],
+      "text": "busza"
+    },
+    "span": 1564,
+    "soundFrames": 5
+  },
+  {
+    "name": "Busia",
+    "phrase": "Dzień dobry",
+    "expected": false,
+    "general": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 15.295688,
+          "start": 14.965688,
+          "word": "dzień"
+        },
+        {
+          "conf": 1.0,
+          "end": 15.895688,
+          "start": 15.325688,
+          "word": "dobry"
+        }
+      ],
+      "text": "dzień dobry"
+    },
+    "focused": {
+      "result": [
+        {
+          "conf": 0.554507,
+          "end": 15.565688,
+          "start": 15.355688,
+          "word": "ok"
+        }
+      ],
+      "text": "ok"
+    },
+    "span": 1971,
+    "soundFrames": 5
+  },
+  {
+    "name": "Busia",
+    "phrase": "Jaka pogoda",
+    "expected": false,
+    "general": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 17.357438,
+          "start": 16.907438,
+          "word": "jaka"
+        },
+        {
+          "conf": 1.0,
+          "end": 18.047438,
+          "start": 17.387438,
+          "word": "pogoda"
+        }
+      ],
+      "text": "jaka pogoda"
+    },
+    "focused": {
+      "text": ""
+    },
+    "span": 2180,
+    "soundFrames": 5
+  },
+  {
+    "name": "Chatek",
+    "phrase": "Chatek",
+    "expected": true,
+    "general": {
+      "result": [
+        {
+          "conf": 0.568934,
+          "end": 0.72,
+          "start": 0.21,
+          "word": "kate"
+        }
+      ],
+      "text": "kate"
+    },
+    "focused": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 0.78,
+          "start": 0.24,
+          "word": "chatek"
+        }
+      ],
+      "text": "chatek"
+    },
+    "span": 1674,
+    "soundFrames": 5
+  },
+  {
+    "name": "Chatek",
+    "phrase": "Czatek",
+    "expected": true,
+    "general": {
+      "result": [
+        {
+          "conf": 0.529903,
+          "end": 2.394062,
+          "start": 1.914062,
+          "word": "kate"
+        }
+      ],
+      "text": "kate"
+    },
+    "focused": {
+      "result": [
+        {
+          "conf": 0.65109,
+          "end": 2.244062,
+          "start": 1.914062,
+          "word": "czat"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.484062,
+          "start": 2.244062,
+          "word": "ek"
+        }
+      ],
+      "text": "czat ek"
+    },
+    "span": 1674,
+    "soundFrames": 5
+  },
+  {
+    "name": "Chatek",
+    "phrase": "Hej Chatek",
+    "expected": true,
+    "general": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 3.88825,
+          "start": 3.55825,
+          "word": "hej"
+        },
+        {
+          "conf": 0.76724,
+          "end": 4.36825,
+          "start": 3.88825,
+          "word": "chatę"
+        }
+      ],
+      "text": "hej chatę"
+    },
+    "focused": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 3.88825,
+          "start": 3.55825,
+          "word": "hej"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.42825,
+          "start": 3.88825,
+          "word": "chatek"
+        }
+      ],
+      "text": "hej chatek"
+    },
+    "span": 1976,
+    "soundFrames": 5
+  },
+  {
+    "name": "Chatek",
+    "phrase": "Kate",
+    "expected": false,
+    "general": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 6.074313,
+          "start": 5.564313,
+          "word": "kate"
+        }
+      ],
+      "text": "kate"
+    },
+    "focused": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 5.804313,
+          "start": 5.564313,
+          "word": "k"
+        }
+      ],
+      "text": "k"
+    },
+    "span": 1611,
+    "soundFrames": 5
+  },
+  {
+    "name": "Chatek",
+    "phrase": "Kasia",
+    "expected": false,
+    "general": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 7.685375,
+          "start": 7.175375,
+          "word": "kasia"
+        }
+      ],
+      "text": "kasia"
+    },
+    "focused": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 7.745375,
+          "start": 7.175375,
+          "word": "k"
+        }
+      ],
+      "text": "k"
+    },
+    "span": 1670,
+    "soundFrames": 5
+  },
+  {
+    "name": "Chatek",
+    "phrase": "Olek",
+    "expected": false,
+    "general": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 8.965812,
+          "start": 8.785812,
+          "word": "o"
+        },
+        {
+          "conf": 1.0,
+          "end": 9.145812,
+          "start": 8.965812,
+          "word": "ile"
+        }
+      ],
+      "text": "o ile"
+    },
+    "focused": {
+      "result": [
+        {
+          "conf": 0.877461,
+          "end": 9.235812,
+          "start": 9.002186,
+          "word": "ek"
+        }
+      ],
+      "text": "ek"
+    },
+    "span": 1506,
+    "soundFrames": 5
+  },
+  {
+    "name": "Chatek",
+    "phrase": "Jaka pogoda",
+    "expected": false,
+    "general": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 10.7425,
+          "start": 10.2925,
+          "word": "jaka"
+        },
+        {
+          "conf": 1.0,
+          "end": 11.4325,
+          "start": 10.7725,
+          "word": "pogoda"
+        }
+      ],
+      "text": "jaka pogoda"
+    },
+    "focused": {
+      "result": [
+        {
+          "conf": 0.870602,
+          "end": 10.7425,
+          "start": 10.5025,
+          "word": "k"
+        }
+      ],
+      "text": "k"
+    },
+    "span": 2180,
+    "soundFrames": 5
+  },
+  {
+    "name": "Luna",
+    "phrase": "Luna",
+    "expected": true,
+    "general": {
+      "result": [
+        {
+          "conf": 0.609892,
+          "end": 0.42,
+          "start": 0.18,
+          "word": "zł"
+        },
+        {
+          "conf": 0.905179,
+          "end": 0.69,
+          "start": 0.45,
+          "word": "a"
+        }
+      ],
+      "text": "zł a"
+    },
+    "focused": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 0.69,
+          "start": 0.18,
+          "word": "luna"
+        }
+      ],
+      "text": "luna"
+    },
+    "span": 1543,
+    "soundFrames": 5
+  },
+  {
+    "name": "Luna",
+    "phrase": "Hej Luna",
+    "expected": true,
+    "general": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 2.143,
+          "start": 1.753,
+          "word": "hej"
+        },
+        {
+          "conf": 0.832554,
+          "end": 2.533,
+          "start": 2.293,
+          "word": "a"
+        }
+      ],
+      "text": "hej a"
+    },
+    "focused": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 2.088825,
+          "start": 1.753,
+          "word": "hej"
+        },
+        {
+          "conf": 0.829501,
+          "end": 2.533,
+          "start": 2.088825,
+          "word": "luna"
+        }
+      ],
+      "text": "hej luna"
+    },
+    "span": 1851,
+    "soundFrames": 5
+  },
+  {
+    "name": "Luna",
+    "phrase": "Nina",
+    "expected": false,
+    "general": {
+      "result": [
+        {
+          "conf": 0.874799,
+          "end": 3.844312,
+          "start": 3.604312,
+          "word": "i"
+        },
+        {
+          "conf": 0.746778,
+          "end": 4.114312,
+          "start": 3.874312,
+          "word": "a"
+        }
+      ],
+      "text": "i a"
+    },
+    "focused": {
+      "text": ""
+    },
+    "span": 1585,
+    "soundFrames": 5
+  },
+  {
+    "name": "Luna",
+    "phrase": "zła",
+    "expected": false,
+    "general": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 5.670125,
+          "start": 5.190125,
+          "word": "zła"
+        }
+      ],
+      "text": "zła"
+    },
+    "focused": {
+      "text": ""
+    },
+    "span": 1562,
+    "soundFrames": 5
+  },
+  {
+    "name": "Luna",
+    "phrase": "Ada",
+    "expected": false,
+    "general": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 7.202687,
+          "start": 6.722687,
+          "word": "ada"
+        }
+      ],
+      "text": "ada"
+    },
+    "focused": {
+      "text": ""
+    },
+    "span": 1517,
+    "soundFrames": 5
+  }
+]

@@ -1,0 +1,429 @@
+[
+  {
+    "phrase": "ile to dwa plus dwa",
+    "general": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 0.451897,
+          "start": 0.18,
+          "word": "ile"
+        },
+        {
+          "conf": 0.936764,
+          "end": 0.69,
+          "start": 0.48,
+          "word": "to"
+        },
+        {
+          "conf": 0.595551,
+          "end": 1.161865,
+          "start": 0.836403,
+          "word": "dwa"
+        },
+        {
+          "conf": 0.684596,
+          "end": 1.8,
+          "start": 1.389387,
+          "word": "dwa"
+        }
+      ],
+      "text": "ile to dwa dwa"
+    },
+    "focused": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 0.45,
+          "start": 0.18,
+          "word": "ile"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.69,
+          "start": 0.48,
+          "word": "to"
+        },
+        {
+          "conf": 0.556692,
+          "end": 0.99,
+          "start": 0.69,
+          "word": "dwa"
+        },
+        {
+          "conf": 0.683435,
+          "end": 1.35,
+          "start": 1.02,
+          "word": "plus"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.8,
+          "start": 1.359497,
+          "word": "dwa"
+        }
+      ],
+      "text": "ile to dwa plus dwa"
+    }
+  },
+  {
+    "phrase": "oblicz pięć razy siedem",
+    "general": {
+      "result": [
+        {
+          "conf": 0.757225,
+          "end": 1.14,
+          "start": 0.69,
+          "word": "pięć"
+        },
+        {
+          "conf": 0.45952,
+          "end": 1.35,
+          "start": 1.14,
+          "word": "i"
+        },
+        {
+          "conf": 0.926835,
+          "end": 2.1,
+          "start": 1.5,
+          "word": "siedem"
+        }
+      ],
+      "text": "pięć i siedem"
+    },
+    "focused": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 0.66,
+          "start": 0.18,
+          "word": "oblicz"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.08,
+          "start": 0.69,
+          "word": "pięć"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.5,
+          "start": 1.08,
+          "word": "razy"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.1,
+          "start": 1.53,
+          "word": "siedem"
+        }
+      ],
+      "text": "oblicz pięć razy siedem"
+    }
+  },
+  {
+    "phrase": "policz dwieście pięćdziesiąt plus sto",
+    "general": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 0.42,
+          "start": 0.21,
+          "word": "po"
+        },
+        {
+          "conf": 0.732983,
+          "end": 0.6,
+          "start": 0.42,
+          "word": "i"
+        },
+        {
+          "conf": 0.5807,
+          "end": 1.26,
+          "start": 0.711694,
+          "word": "dwadzieścia"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.1,
+          "start": 1.29,
+          "word": "pięćdziesiąt"
+        },
+        {
+          "conf": 0.894431,
+          "end": 2.43,
+          "start": 2.1,
+          "word": "plus"
+        },
+        {
+          "conf": 0.894431,
+          "end": 2.82,
+          "start": 2.43,
+          "word": "to"
+        }
+      ],
+      "text": "po i dwadzieścia pięćdziesiąt plus to"
+    },
+    "focused": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 0.69,
+          "start": 0.21,
+          "word": "policz"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.26,
+          "start": 0.69,
+          "word": "dwadzieścia"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.1,
+          "start": 1.29,
+          "word": "pięćdziesiąt"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.43,
+          "start": 2.1,
+          "word": "plus"
+        },
+        {
+          "conf": 0.627202,
+          "end": 2.82,
+          "start": 2.43,
+          "word": "to"
+        }
+      ],
+      "text": "policz dwadzieścia pięćdziesiąt plus to"
+    }
+  },
+  {
+    "phrase": "ile wynosi dziewięć podzielić przez trzy",
+    "general": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 0.48,
+          "start": 0.18,
+          "word": "ile"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.99,
+          "start": 0.48,
+          "word": "wynosi"
+        },
+        {
+          "conf": 0.5049,
+          "end": 2.64,
+          "start": 2.37,
+          "word": "się"
+        }
+      ],
+      "text": "ile wynosi się"
+    },
+    "focused": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 0.48,
+          "start": 0.18,
+          "word": "ile"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.99,
+          "start": 0.48,
+          "word": "wynosi"
+        }
+      ],
+      "text": "ile wynosi"
+    }
+  },
+  {
+    "phrase": "ile to dwa przecinek pięć razy cztery",
+    "general": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 0.450317,
+          "start": 0.18,
+          "word": "ile"
+        },
+        {
+          "conf": 0.989433,
+          "end": 0.69,
+          "start": 0.48,
+          "word": "to"
+        },
+        {
+          "conf": 0.403695,
+          "end": 1.68,
+          "start": 1.35,
+          "word": "chiny"
+        },
+        {
+          "conf": 0.353368,
+          "end": 2.49,
+          "start": 2.30379,
+          "word": "i"
+        },
+        {
+          "conf": 0.70268,
+          "end": 3.03,
+          "start": 2.79,
+          "word": "te"
+        }
+      ],
+      "text": "ile to chiny i te"
+    },
+    "focused": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 0.45,
+          "start": 0.18,
+          "word": "ile"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.69,
+          "start": 0.48,
+          "word": "to"
+        },
+        {
+          "conf": 0.700233,
+          "end": 0.99,
+          "start": 0.69,
+          "word": "dwa"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.8,
+          "start": 1.11,
+          "word": "przecinek"
+        },
+        {
+          "conf": 0.603599,
+          "end": 2.28,
+          "start": 1.83,
+          "word": "pięć"
+        }
+      ],
+      "text": "ile to dwa przecinek pięć"
+    }
+  },
+  {
+    "phrase": "ile to kosztuje pięć kilo",
+    "general": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 0.455098,
+          "start": 0.18,
+          "word": "ile"
+        },
+        {
+          "conf": 0.830061,
+          "end": 0.66,
+          "start": 0.48,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.23,
+          "start": 0.66,
+          "word": "kosztuje"
+        },
+        {
+          "conf": 0.913251,
+          "end": 1.65,
+          "start": 1.23,
+          "word": "pięć"
+        },
+        {
+          "conf": 0.913251,
+          "end": 2.16,
+          "start": 1.65,
+          "word": "kilo"
+        }
+      ],
+      "text": "ile to kosztuje pięć kilo"
+    },
+    "focused": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 0.45,
+          "start": 0.18,
+          "word": "ile"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.66,
+          "start": 0.45,
+          "word": "to"
+        },
+        {
+          "conf": 0.819159,
+          "end": 1.53,
+          "start": 1.23,
+          "word": "pięć"
+        }
+      ],
+      "text": "ile to pięć"
+    }
+  },
+  {
+    "phrase": "ile to dwa do potęgi trzy",
+    "general": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 0.48,
+          "start": 0.18,
+          "word": "ile"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.69,
+          "start": 0.48,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.74,
+          "start": 1.14,
+          "word": "potęgi"
+        }
+      ],
+      "text": "ile to potęgi"
+    },
+    "focused": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 0.45,
+          "start": 0.18,
+          "word": "ile"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.69,
+          "start": 0.48,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.74,
+          "start": 1.14,
+          "word": "potęgi"
+        }
+      ],
+      "text": "ile to potęgi"
+    }
+  }
+]

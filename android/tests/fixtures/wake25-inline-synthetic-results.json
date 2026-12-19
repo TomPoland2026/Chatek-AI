@@ -1,0 +1,853 @@
+[
+  {
+    "name": "Busia",
+    "phrase": "Busia która godzina",
+    "expected": true,
+    "general": {
+      "result": [
+        {
+          "conf": 0.803172,
+          "end": 0.66,
+          "start": 0.21,
+          "word": "burza"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.163835,
+          "start": 0.69,
+          "word": "która"
+        },
+        {
+          "conf": 0.460784,
+          "end": 1.53,
+          "start": 1.35,
+          "word": "i"
+        }
+      ],
+      "text": "burza która i"
+    },
+    "focused": {
+      "result": [
+        {
+          "conf": 0.820896,
+          "end": 0.66,
+          "start": 0.21,
+          "word": "busza"
+        }
+      ],
+      "text": "busza"
+    }
+  },
+  {
+    "name": "Busia",
+    "phrase": "Hej Busia jaka pogoda",
+    "expected": true,
+    "general": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 0.54,
+          "start": 0.21,
+          "word": "hej"
+        },
+        {
+          "conf": 0.618018,
+          "end": 0.93,
+          "start": 0.54,
+          "word": "busa"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.38,
+          "start": 0.99,
+          "word": "jaka"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.04,
+          "start": 1.41,
+          "word": "pogoda"
+        }
+      ],
+      "text": "hej busa jaka pogoda"
+    },
+    "focused": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 0.54,
+          "start": 0.21,
+          "word": "hej"
+        },
+        {
+          "conf": 0.709598,
+          "end": 0.93,
+          "start": 0.54,
+          "word": "busza"
+        }
+      ],
+      "text": "hej busza"
+    }
+  },
+  {
+    "name": "Busia",
+    "phrase": "Busiu podaj godzinę",
+    "expected": true,
+    "general": {
+      "result": [
+        {
+          "conf": 0.499717,
+          "end": 0.975,
+          "start": 0.6,
+          "word": "podaj"
+        },
+        {
+          "conf": 0.500283,
+          "end": 1.05,
+          "start": 0.975,
+          "word": "i"
+        },
+        {
+          "conf": 0.677224,
+          "end": 1.65,
+          "start": 1.05,
+          "word": "mogile"
+        }
+      ],
+      "text": "podaj i mogile"
+    },
+    "focused": {
+      "result": [
+        {
+          "conf": 0.688311,
+          "end": 0.51,
+          "start": 0.21,
+          "word": "busza"
+        }
+      ],
+      "text": "busza"
+    }
+  },
+  {
+    "name": "Busia",
+    "phrase": "Buzia co potrafisz",
+    "expected": true,
+    "general": {
+      "result": [
+        {
+          "conf": 0.383214,
+          "end": 0.63,
+          "start": 0.24,
+          "word": "unia"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.93,
+          "start": 0.66,
+          "word": "co"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.74,
+          "start": 0.93,
+          "word": "potrafisz"
+        }
+      ],
+      "text": "unia co potrafisz"
+    },
+    "focused": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 0.63,
+          "start": 0.21,
+          "word": "buzia"
+        }
+      ],
+      "text": "buzia"
+    }
+  },
+  {
+    "name": "Busia",
+    "phrase": "Kasia która godzina",
+    "expected": false,
+    "general": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 0.72,
+          "start": 0.24,
+          "word": "kasia"
+        },
+        {
+          "conf": 0.728973,
+          "end": 1.2,
+          "start": 0.78,
+          "word": "która"
+        },
+        {
+          "conf": 0.462183,
+          "end": 1.59,
+          "start": 1.26,
+          "word": "robi"
+        }
+      ],
+      "text": "kasia która robi"
+    },
+    "focused": {
+      "result": [
+        {
+          "conf": 0.579629,
+          "end": 1.53,
+          "start": 1.26,
+          "word": "ok"
+        }
+      ],
+      "text": "ok"
+    }
+  },
+  {
+    "name": "Busia",
+    "phrase": "USA to państwo",
+    "expected": false,
+    "general": {
+      "result": [
+        {
+          "conf": 0.717572,
+          "end": 0.63,
+          "start": 0.18,
+          "word": "uefa"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.81,
+          "start": 0.63,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.56,
+          "start": 0.81,
+          "word": "państwo"
+        }
+      ],
+      "text": "uefa to państwo"
+    },
+    "focused": {
+      "text": ""
+    }
+  },
+  {
+    "name": "Busia",
+    "phrase": "Basia która godzina",
+    "expected": false,
+    "general": {
+      "result": [
+        {
+          "conf": 0.963297,
+          "end": 0.66,
+          "start": 0.21,
+          "word": "asia"
+        },
+        {
+          "conf": 0.652499,
+          "end": 1.17,
+          "start": 0.78,
+          "word": "córka"
+        }
+      ],
+      "text": "asia córka"
+    },
+    "focused": {
+      "result": [
+        {
+          "conf": 0.870682,
+          "end": 0.66,
+          "start": 0.21,
+          "word": "bozia"
+        }
+      ],
+      "text": "bozia"
+    }
+  },
+  {
+    "name": "Busia",
+    "phrase": "Opowiedz o Busii",
+    "expected": false,
+    "general": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 0.48,
+          "start": 0.18,
+          "word": "o"
+        },
+        {
+          "conf": 0.7997,
+          "end": 1.11,
+          "start": 0.75,
+          "word": "sobie"
+        },
+        {
+          "conf": 0.573933,
+          "end": 1.5,
+          "start": 1.29,
+          "word": "i"
+        }
+      ],
+      "text": "o sobie i"
+    },
+    "focused": {
+      "result": [
+        {
+          "conf": 0.786771,
+          "end": 0.96,
+          "start": 0.75,
+          "word": "halo"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.5,
+          "start": 0.96,
+          "word": "buzi"
+        }
+      ],
+      "text": "halo buzi"
+    }
+  },
+  {
+    "name": "Chatek",
+    "phrase": "Chatek która godzina",
+    "expected": true,
+    "general": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 0.66,
+          "start": 0.21,
+          "word": "kate"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.23,
+          "start": 0.75,
+          "word": "która"
+        },
+        {
+          "conf": 0.651744,
+          "end": 1.62,
+          "start": 1.44,
+          "word": "i"
+        }
+      ],
+      "text": "kate która i"
+    },
+    "focused": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 0.81,
+          "start": 0.21,
+          "word": "chatek"
+        }
+      ],
+      "text": "chatek"
+    }
+  },
+  {
+    "name": "Chatek",
+    "phrase": "Hej Chatek powiedz coś",
+    "expected": true,
+    "general": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 0.54,
+          "start": 0.21,
+          "word": "hej"
+        },
+        {
+          "conf": 0.573207,
+          "end": 0.96,
+          "start": 0.54,
+          "word": "chatę"
+        },
+        {
+          "conf": 0.957642,
+          "end": 1.26,
+          "start": 1.05,
+          "word": "po"
+        },
+        {
+          "conf": 0.821228,
+          "end": 2.1,
+          "start": 1.65,
+          "word": "cóż"
+        }
+      ],
+      "text": "hej chatę po cóż"
+    },
+    "focused": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 0.54,
+          "start": 0.21,
+          "word": "hej"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.05,
+          "start": 0.54,
+          "word": "chatek"
+        }
+      ],
+      "text": "hej chatek"
+    }
+  },
+  {
+    "name": "Chatek",
+    "phrase": "Czatek jaka pogoda",
+    "expected": true,
+    "general": {
+      "result": [
+        {
+          "conf": 0.801767,
+          "end": 0.66,
+          "start": 0.24,
+          "word": "kate"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.14,
+          "start": 0.69,
+          "word": "jaka"
+        },
+        {
+          "conf": 0.834787,
+          "end": 1.8,
+          "start": 1.14,
+          "word": "podłoga"
+        }
+      ],
+      "text": "kate jaka podłoga"
+    },
+    "focused": {
+      "result": [
+        {
+          "conf": 0.768892,
+          "end": 0.54,
+          "start": 0.24,
+          "word": "czat"
+        },
+        {
+          "conf": 0.448439,
+          "end": 0.66,
+          "start": 0.54,
+          "word": "e"
+        },
+        {
+          "conf": 0.448439,
+          "end": 0.9,
+          "start": 0.66,
+          "word": "k"
+        }
+      ],
+      "text": "czat e k"
+    }
+  },
+  {
+    "name": "Chatek",
+    "phrase": "Czatku która godzina",
+    "expected": true,
+    "general": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 0.69,
+          "start": 0.24,
+          "word": "czapki"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.23,
+          "start": 0.72,
+          "word": "która"
+        },
+        {
+          "conf": 0.459732,
+          "end": 1.600554,
+          "start": 1.26,
+          "word": "rogi"
+        }
+      ],
+      "text": "czapki która rogi"
+    },
+    "focused": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 0.51,
+          "start": 0.24,
+          "word": "czat"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.75,
+          "start": 0.51,
+          "word": "ku"
+        }
+      ],
+      "text": "czat ku"
+    }
+  },
+  {
+    "name": "Chatek",
+    "phrase": "Chatka która godzina",
+    "expected": true,
+    "general": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 0.78,
+          "start": 0.21,
+          "word": "chatka"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.262873,
+          "start": 0.81,
+          "word": "która"
+        },
+        {
+          "conf": 0.579568,
+          "end": 1.65,
+          "start": 1.29,
+          "word": "robi"
+        }
+      ],
+      "text": "chatka która robi"
+    },
+    "focused": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 0.78,
+          "start": 0.21,
+          "word": "chatka"
+        }
+      ],
+      "text": "chatka"
+    }
+  },
+  {
+    "name": "Chatek",
+    "phrase": "Kate gdzie mieszkasz",
+    "expected": false,
+    "general": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 0.66,
+          "start": 0.24,
+          "word": "kate"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.62,
+          "start": 0.93,
+          "word": "mieszkasz"
+        }
+      ],
+      "text": "kate mieszkasz"
+    },
+    "focused": {
+      "result": [
+        {
+          "conf": 0.860848,
+          "end": 0.66,
+          "start": 0.24,
+          "word": "chatek"
+        }
+      ],
+      "text": "chatek"
+    }
+  },
+  {
+    "name": "Chatek",
+    "phrase": "Kasia co robisz",
+    "expected": false,
+    "general": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 0.69,
+          "start": 0.24,
+          "word": "kasia"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.02,
+          "start": 0.75,
+          "word": "co"
+        },
+        {
+          "conf": 0.581214,
+          "end": 1.56,
+          "start": 1.05,
+          "word": "robić"
+        }
+      ],
+      "text": "kasia co robić"
+    },
+    "focused": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 0.69,
+          "start": 0.24,
+          "word": "k"
+        }
+      ],
+      "text": "k"
+    }
+  },
+  {
+    "name": "Chatek",
+    "phrase": "Pogoda w Łodzi",
+    "expected": false,
+    "general": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 0.773358,
+          "start": 0.21,
+          "word": "pogoda"
+        },
+        {
+          "conf": 0.555473,
+          "end": 1.44,
+          "start": 1.14,
+          "word": "i"
+        }
+      ],
+      "text": "pogoda i"
+    },
+    "focused": {
+      "result": [
+        {
+          "conf": 0.718462,
+          "end": 1.41,
+          "start": 1.17,
+          "word": "e"
+        }
+      ],
+      "text": "e"
+    }
+  },
+  {
+    "name": "Luna",
+    "phrase": "Luna która godzina",
+    "expected": true,
+    "general": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 0.6,
+          "start": 0.18,
+          "word": "druga"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.11,
+          "start": 0.69,
+          "word": "tura"
+        }
+      ],
+      "text": "druga tura"
+    },
+    "focused": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 0.6,
+          "start": 0.18,
+          "word": "luna"
+        }
+      ],
+      "text": "luna"
+    }
+  },
+  {
+    "name": "Luna",
+    "phrase": "Hej Luna jaka pogoda",
+    "expected": true,
+    "general": {
+      "result": [
+        {
+          "conf": 0.884491,
+          "end": 0.590709,
+          "start": 0.21,
+          "word": "hej"
+        },
+        {
+          "conf": 0.632948,
+          "end": 0.84,
+          "start": 0.72,
+          "word": "a"
+        },
+        {
+          "conf": 0.907849,
+          "end": 1.29,
+          "start": 0.9,
+          "word": "jaka"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.98,
+          "start": 1.32,
+          "word": "pogoda"
+        }
+      ],
+      "text": "hej a jaka pogoda"
+    },
+    "focused": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 0.54,
+          "start": 0.21,
+          "word": "hej"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.84,
+          "start": 0.54,
+          "word": "luna"
+        }
+      ],
+      "text": "hej luna"
+    }
+  },
+  {
+    "name": "Luna",
+    "phrase": "Luno podaj godzinę",
+    "expected": true,
+    "general": {
+      "result": [
+        {
+          "conf": 0.664763,
+          "end": 0.54,
+          "start": 0.18,
+          "word": "długo"
+        },
+        {
+          "conf": 0.664763,
+          "end": 0.9,
+          "start": 0.54,
+          "word": "boga"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.99,
+          "start": 0.9,
+          "word": "i"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.56,
+          "start": 0.99,
+          "word": "mogile"
+        }
+      ],
+      "text": "długo boga i mogile"
+    },
+    "focused": {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 0.51,
+          "start": 0.18,
+          "word": "luna"
+        }
+      ],
+      "text": "luna"
+    }
+  },
+  {
+    "name": "Luna",
+    "phrase": "Nina która godzina",
+    "expected": false,
+    "general": {
+      "result": [
+        {
+          "conf": 0.69568,
+          "end": 0.42,
+          "start": 0.21,
+          "word": "i"
+        },
+        {
+          "conf": 0.633492,
+          "end": 1.11,
+          "start": 0.72,
+          "word": "tura"
+        },
+        {
+          "conf": 0.741915,
+          "end": 1.41681,
+          "start": 1.2345,
+          "word": "i"
+        },
+        {
+          "conf": 0.47854,
+          "end": 1.74,
+          "start": 1.53,
+          "word": "a"
+        }
+      ],
+      "text": "i tura i a"
+    },
+    "focused": {
+      "result": [
+        {
+          "conf": 0.371138,
+          "end": 0.724934,
+          "start": 0.694934,
+          "word": "[unk]"
+        }
+      ],
+      "text": "[unk]"
+    }
+  },
+  {
+    "name": "Luna",
+    "phrase": "Zła pogoda w Łodzi",
+    "expected": false,
+    "general": {
+      "result": [
+        {
+          "conf": 0.792624,
+          "end": 0.57,
+          "start": 0.24,
+          "word": "zła"
+        },
+        {
+          "conf": 0.91677,
+          "end": 1.14,
+          "start": 0.57,
+          "word": "pogoda"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.8,
+          "start": 1.541028,
+          "word": "i"
+        }
+      ],
+      "text": "zła pogoda i"
+    },
+    "focused": {
+      "text": ""
+    }
+  }
+]

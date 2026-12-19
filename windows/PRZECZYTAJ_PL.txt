@@ -1,0 +1,73 @@
+CHATEK AI — Windows 1.0
+========================
+
+Wymagania: Windows 10 lub 11, 64-bit, mikrofon; internet przy pierwszym uruchomieniu
+i do pobierania informacji z sieci. Po pobraniu modelu rozpoznawanie mowy jest lokalne.
+
+URUCHAMIANIE
+1. Wypakuj CAŁE archiwum ZIP do własnego folderu (np. Dokumenty\Chatek).
+2. Kliknij START.bat. Nie uruchamiaj go bezpośrednio z archiwum.
+3. Jeżeli nie masz Python 3.12 x64 z Tkinter, launcher zapyta o zgodę na pobranie
+   oficjalnego, zweryfikowanego podpisem instalatora. Instalacja lokalna nie wymaga
+   administratora ani globalnej zmiany PATH. Następnie zainstaluje biblioteki z PyPI
+   w osobnym środowisku użytkownika (kilka minut).
+4. Wybierz imię (domyślnie Busia) i mikrofon, zapisz ustawienia. Kliknij Asystent.
+   Przy pierwszym użyciu aplikacja poprosi o pobranie polskiego Vosk (~51 MB).
+5. Powiedz samo imię, poczekaj na „Słucham” i zadaj pytanie. Możesz także powiedzieć
+   imię razem z pytaniem lub wpisać pytanie z klawiatury.
+6. Zmień suwak czasu po „Słucham” (5–120 s), wzmocnienie (0,5–16×), czułość i
+   głośność. Zapisany czas działa od kolejnego wywołania. Imię, warianty i źródło
+   mikrofonu są stosowane po ponownym uruchomieniu nasłuchu.
+7. Minimalizacja okna nie kończy nasłuchu. „Zatrzymaj” wyłącza mikrofon. Wywoływanie
+   nie wymaga klucza API ani modelu generatywnego. Nie ma autostartu przy logowaniu.
+
+FUNKCJE
+• 36 gotowych imion z wariantami, własne hasło, podwójne rozpoznawanie krótkiego imienia
+  (Vosk + ograniczone słownictwo). Lektor mówi „Słucham” przed oknem pytania.
+• Wikipedia PL, angielska Wikipedia z tłumaczeniem, wyniki wyszukiwania WWW i odczyt
+  adresu/przypiętej strony. Konkretne liczby ludności i powierzchnia, jeśli dostępne
+  w Wikidanych, z datą/kontrolą jednostki. Źródła są linkami pod odpowiedzią.
+• Pogoda Open-Meteo, wiadomości RSS Google News, ciekawostka z Wikipedii (cache na
+  dzień), horoskop rozrywkowy, rzut monetą, kalkulator, notatki/listy zadań i zakupy.
+• „Więcej” wyświetla dodatkowe pobrane fragmenty. 30 sekund na głosowe „więcej”
+  bez imienia po odpowiedzi ze szczegółami. W trybie offline: lokalne funkcje i
+  wyszukiwanie odpowiedzi z historii. Eksport TXT i czyszczenie historii.
+• Przy maksymalnym wzmocnieniu mikrofonu wzmocniony będzie również szum; zacznij od
+  6× i czułości 95%, dopiero potem podnoś.
+
+WAZNE
+To samodzielna wersja desktopowa, nie emulator Androida. Nie jest pełną kopią
+wszystkich modułów Androida: nie ma kamery i gestów, radia, wydarzeń Ticketmaster
+ani natywnej usługi Androida. Nie ma generatywnego LLM, więc nie każde sformułowanie
+pytania zostanie dobrze zinterpretowane. Informacje pochodzą ze źródeł i mogą być
+nieaktualne; sprawdzaj źródła. Publiczne wyszukiwarki i tłumaczenie mogą limitować
+dostęp lub zmieniać interfejs. Za pierwszym razem instalowanie może potrwać.
+
+Dźwięk jest dekodowany lokalnie. Podczas lektora analizowanie mikrofonu jest
+wstrzymywane. W trybie Internet tekst pytań i fragmenty stron mogą trafić do
+Wikipedia/Wikidata, DuckDuckGo, publicznych usług tłumaczeniowych Google/MyMemory
+i odpowiednich źródeł. Nie używa płatnego API, nie wysyła nagrań. Lokalna historia
+i ustawienia: %LOCALAPPDATA%\TorsteinApps\ChatekAI. Usuń historię w programie.
+
+Głos lektora: używany jest klasyczny lokalny głos SAPI Windows. W Ustawieniach
+Windows → Czas i język → Mowa dodaj polski głos. Jeżeli nie ma głosu SAPI w danym
+języku, tekst jest nadal wyświetlany, a rozmowa wznawia się bez odczytu.
+Jeżeli pojawi się błąd mikrofonu, sprawdź Ustawienia Windows → Prywatność i
+zabezpieczenia → Mikrofon → dostęp dla aplikacji klasycznych; odśwież urządzenia.
+Podczas uśpienia/hibernacji komputer nie nasłuchuje.
+
+Jeżeli START.bat nie zdoła zainstalować Pythona, zainstaluj ręcznie Python 3.12 x64
+z python.org z opcją Tcl/Tk i pip, następnie uruchom ponownie. W razie błędu DLL
+zainstaluj z witryny Microsoft aktualny Visual C++ Redistributable x64.
+Możesz również samodzielnie uruchomić kod: python -m pip install -r requirements.txt
+i python app.py w Python 3.12.
+
+TESTY
+Przetestowano składnię i testy funkcjonalne Python (w tym 23/23 przykładów
+syntetycznych wywołań z polskiego modelu, obliczenia, okno 5–120 s, lokalną historię,
+segmentację sygnału). Sprawdzono rzeczywiste zapytania do Wikipedia/Wikidata oraz
+tłumaczenie EN→PL w środowisku wykonawczym. Nie testowano na fizycznym Windows,
+mikrofonie/SAPI ani nie potwierdzono renderowania GUI w headless Linux. To wersja
+1.0 do sprawdzenia na Twoim komputerze, nie gotowy plik EXE.
+
+Źródła aplikacji są w tym ZIP. Testy: python tests/test_core.py.
