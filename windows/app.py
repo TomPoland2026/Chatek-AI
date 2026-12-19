@@ -128,7 +128,7 @@ def mathceil(n):
     return math.ceil(n)
 class Chatek:
     def __init__(self,root):
-        self.root=root;root.title("Chatek AI 1.1 • Windows");root.geometry("1040x760");root.minsize(850,590);rich_style(root)
+        self.root=root;root.title("Chatek AI • Windows");root.geometry("1040x760");root.minsize(850,590);rich_style(root)
         self.settings=Settings(ROOT/"settings.json",{"name":"Busia","aliases":"","city":"Łódź","wait":20,"gain":6.0,"sensitivity":95,"online":True,"english":True,"require_name":True,"read":True,"read_typed":False,"volume":0.95,"rate":175,"pinned":"","device_label":"Domyślny mikrofon"})
         self.bus=UiBus(root);self.speaker=Speaker(self.bus,self.tts_error);self.engine=Assistant(ROOT);self.session=None;self.model=None;self.model_lock=threading.Lock();self.download_lock=threading.Lock();self.speaking=False;self.busy=False;self.last=None;self.closing=False;self.request=0
         self.history=[]
@@ -151,32 +151,26 @@ class Chatek:
         outer=ttk.Frame(self.root,padding=18);outer.pack(fill="both",expand=True)
         header=ttk.Frame(outer);header.pack(fill="x")
         ttk.Label(header,text="Chatek AI",style="Header.TLabel").pack(side="left")
-        ttk.Label(header,text="Twój asystent głosowy i tekstowy",style="Muted.TLabel").pack(side="left",padx=15)
+        ttk.Label(header,text="WINDOWS  •  Asystent bez modelu generatywnego",style="Muted.TLabel").pack(side="left",padx=15)
         ttk.Checkbutton(header,text="Internet",variable=self.var("online",tk.BooleanVar),command=self.save).pack(side="right")
-        tabs=ttk.Notebook(outer);tabs.pack(fill="both",expand=True,pady=(15,10))
-        chat=ttk.Frame(tabs,padding=14);tabs.add(chat,text="  Rozmowa  ");chat.rowconfigure(2,weight=1);chat.columnconfigure(0,weight=1)
-        panel=ttk.Frame(tabs,padding=16);tabs.add(panel,text="  Ustawienia  ")
-        upper=ttk.Frame(chat);upper.grid(row=0,column=0,columnspan=2,sticky="ew",pady=(0,8))
-        ttk.Label(upper,text="W czym mogę Ci pomóc?",style="Title.TLabel").pack(side="left")
-        ttk.Button(upper,text="Eksport historii",command=self.export).pack(side="right")
-        ttk.Button(upper,text="Wyczyść historię",command=self.clear).pack(side="right",padx=6)
-        top=ttk.Frame(chat);top.grid(row=1,column=0,sticky="ew",pady=(0,8))
+        body=ttk.Frame(outer);body.pack(fill="both",expand=True,pady=(15,10));body.columnconfigure(0,weight=1);body.rowconfigure(0,weight=1)
+        chat=ttk.Frame(body);chat.grid(row=0,column=0,sticky="nsew",padx=(0,12));chat.rowconfigure(1,weight=1);chat.columnconfigure(0,weight=1)
+        top=ttk.Frame(chat);top.grid(row=0,column=0,sticky="ew",pady=(0,8))
         for txt,cmd in [("Pogoda",lambda:self.ask("pogoda")),("Wiadomości",lambda:self.ask("wiadomości z Polski")),("Ciekawostka",lambda:self.ask("ciekawostka dnia")),("Moneta",lambda:self.ask("rzuć monetą")),("Więcej",lambda:self.ask("więcej"))]:
             ttk.Button(top,text=txt,command=cmd).pack(side="left",padx=(0,5))
-        self.transcript=text_widget(chat,state="disabled",spacing1=3,spacing3=5);self.transcript.grid(row=2,column=0,sticky="nsew");scroll=ttk.Scrollbar(chat,command=self.transcript.yview);scroll.grid(row=2,column=1,sticky="ns");self.transcript.configure(yscrollcommand=scroll.set)
+        self.transcript=text_widget(chat,state="disabled");self.transcript.grid(row=1,column=0,sticky="nsew");scroll=ttk.Scrollbar(chat,command=self.transcript.yview);scroll.grid(row=1,column=1,sticky="ns");self.transcript.configure(yscrollcommand=scroll.set)
         self.transcript.tag_configure("user",foreground="#91c6ff",font=("Segoe UI",10,"bold"));self.transcript.tag_configure("assistant",foreground=ACCENT,font=("Segoe UI",10,"bold"));self.transcript.tag_configure("link",foreground="#8ad2ff",underline=True)
-        request=ttk.Frame(chat);request.grid(row=3,column=0,columnspan=2,sticky="ew",pady=(10,0));request.columnconfigure(0,weight=1)
+        request=ttk.Frame(chat);request.grid(row=2,column=0,columnspan=2,sticky="ew",pady=(10,0));request.columnconfigure(0,weight=1)
         self.input=ttk.Entry(request);self.input.grid(row=0,column=0,sticky="ew");self.input.bind("<Return>",lambda e:self.send())
         self.send_btn=ttk.Button(request,text="Wyślij",style="Accent.TButton",command=self.send);self.send_btn.grid(row=0,column=1,padx=(8,0))
-        action=ttk.Frame(chat);action.grid(row=4,column=0,columnspan=2,sticky="ew",pady=(9,0))
+        action=ttk.Frame(chat);action.grid(row=3,column=0,columnspan=2,sticky="ew",pady=(9,0))
         self.mic_btn=ttk.Button(action,text="🎙 Pytanie",command=lambda:self.start_voice("once"));self.mic_btn.pack(side="left")
         self.listen_btn=ttk.Button(action,text="▶ Asystent",style="Accent.TButton",command=lambda:self.start_voice("continuous"));self.listen_btn.pack(side="left",padx=6)
         ttk.Button(action,text="■ Zatrzymaj",command=self.stop_voice).pack(side="left")
         ttk.Button(action,text="Odczytaj odpowiedź",command=self.read_last).pack(side="right")
-        ttk.Label(panel,text="Dostosuj asystenta",style="Title.TLabel").pack(anchor="w",pady=(0,8))
-        ttk.Label(panel,text="Wybierz imię, mikrofon, głos i źródła odpowiedzi.",style="Muted.TLabel").pack(anchor="w",pady=(0,12))
-        ttk.Button(panel,text="Zapisz ustawienia",style="Accent.TButton",command=self.save).pack(side="bottom",fill="x",pady=(12,0))
-        canvas=tk.Canvas(panel,width=620,height=200,bg=BG,highlightthickness=0);canvas.pack(side="left",fill="both",expand=True)
+        panel=ttk.Frame(body,padding=12,style="Panel.TFrame");panel.grid(row=0,column=1,sticky="ns")
+        ttk.Label(panel,text="Asystent głosowy",style="PanelTitle.TLabel").pack(anchor="w",pady=(0,8))
+        canvas=tk.Canvas(panel,width=270,height=200,bg=BG,highlightthickness=0);canvas.pack(side="left",fill="both",expand=True)
         sb=ttk.Scrollbar(panel,command=canvas.yview);sb.pack(side="right",fill="y");canvas.configure(yscrollcommand=sb.set)
         fields=ttk.Frame(canvas);window=canvas.create_window(0,0,anchor="nw",window=fields);fields.columnconfigure(0,weight=1)
         fields.bind("<Configure>",lambda e:canvas.configure(scrollregion=canvas.bbox("all")));canvas.bind("<Configure>",lambda e:canvas.itemconfigure(window,width=e.width))
@@ -204,6 +198,9 @@ class Chatek:
             ttk.Checkbutton(fields,text=t,variable=self.var(k,tk.BooleanVar)).grid(row=row,column=0,sticky="w");row+=1
         label("Domyślne miasto");ttk.Entry(fields,textvariable=self.var("city",tk.StringVar),width=24).grid(row=row,column=0,sticky="ew");row+=1
         label("Przypięta strona (opcjonalnie)");ttk.Entry(fields,textvariable=self.var("pinned",tk.StringVar),width=24).grid(row=row,column=0,sticky="ew");row+=1
+        ttk.Button(fields,text="Zapisz ustawienia",style="Accent.TButton",command=self.save).grid(row=row,column=0,sticky="ew",pady=(12,4));row+=1
+        ttk.Button(fields,text="Eksport historii",command=self.export).grid(row=row,column=0,sticky="ew",pady=3);row+=1
+        ttk.Button(fields,text="Wyczyść historię",command=self.clear).grid(row=row,column=0,sticky="ew")
         status=ttk.Frame(outer);status.pack(fill="x");self.status=tk.StringVar(value="Gotowy • mikrofon wyłączony");ttk.Label(status,textvariable=self.status,style="Muted.TLabel",wraplength=730).pack(side="left",fill="x",expand=True)
         self.level=ttk.Progressbar(status,length=100,maximum=100);self.level.pack(side="right")
     def refresh_devices(self):

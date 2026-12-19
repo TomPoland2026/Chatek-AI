@@ -1,5 +1,10 @@
 # Chatek AI
 
+> **Wersja stabilna (zalecana): Android 2.6 / Windows 1.0.** [Pobierz sprawdzone wydanie](https://github.com/TomPoland2026/Chatek-AI/releases/tag/v2.6-android).
+>
+> Odświeżony interfejs (Android 2.7 / Windows 1.1) pozostaje [wydaniem do testów](https://github.com/TomPoland2026/Chatek-AI/releases/tag/v2.7-android), ponieważ użytkownik zgłosił problemy. Kod jest w gałęzi [experimental-ui](https://github.com/TomPoland2026/Chatek-AI/tree/experimental-ui).
+
+
 **Polski asystent głosowy na Androida i Windows — bez generatywnego modelu językowego i bez obowiązkowego płatnego API.**
 
 [English documentation](README.en.md) · [Android — instrukcja](android/README_PL.md) · [Windows — instrukcja](windows/PRZECZYTAJ_PL.txt)
@@ -8,14 +13,10 @@
 
 | Platforma | Wersja | Pakiet |
 | --- | --- | --- |
-| Android 8.0+ (API 26) | 2.7 | [APK 2.7](downloads/Chatek_AI_2.7.apk) · [Kod ZIP](downloads/Chatek_AI_2.7_Android_Studio.zip) |
-| Windows 10/11 x64 | 1.1 | [Chatek_AI_Windows_1.1.zip](downloads/Chatek_AI_Windows_1.1.zip) |
+| Android 8.0+ (API 26) | 2.6 | [APK 2.6](downloads/Chatek_AI_2.6.apk) · [Kod ZIP](downloads/Chatek_AI_2.6_Android_Studio.zip) |
+| Windows 10/11 x64 | 1.0 | [Chatek_AI_Windows_1.0.zip](downloads/Chatek_AI_Windows_1.0.zip) |
 
-Windows: wypakuj ZIP do folderu i uruchom `START.bat`. Launcher może poprosić o zgodę na instalację Python 3.12 i zależności. Android: pobierz APK przez przycisk Download raw file na GitHubie. Wersja podpisana jak poprzednie aktualizacje Chatka; zweryfikuj sumę SHA-256 w [SHA256SUMS-2.7.txt](downloads/SHA256SUMS-2.7.txt). Do własnej kompilacji pobierz kod i otwórz folder `android/` w Android Studio (JDK 17 i Android SDK 35), lub uruchom `gradlew.bat assembleDebug`. Instalacje samodzielnie podpisane mogą nie aktualizować istniejącego APK.
-
-## Nowy interfejs 2.7 / 1.1
-
-Ekran rozmowy z szybkim dostępem do narzędzi, historii i ustawień, większe przyciski i czytelniejsze odpowiedzi. Android zachowuje dotychczasowe ID i podpis. Windows ma oddzielną zakładkę ustawień. Funkcjonalność zachowana; kompilacja, testy logiki i podpis APK sprawdzone. Nie testowano jeszcze na fizycznym telefonie ani systemie Windows.
+Windows: wypakuj ZIP do folderu i uruchom `START.bat`. Launcher może poprosić o zgodę na instalację Python 3.12 i zależności. Android: pobierz APK przez przycisk Download raw file na GitHubie. Wersja podpisana jak poprzednie aktualizacje Chatka; zweryfikuj sumę SHA-256 w [SHA256SUMS.txt](downloads/SHA256SUMS.txt). Do własnej kompilacji pobierz kod i otwórz folder `android/` w Android Studio (JDK 17 i Android SDK 35), lub uruchom `gradlew.bat assembleDebug`. Instalacje samodzielnie podpisane mogą nie aktualizować istniejącego APK.
 
 ## Co potrafi?
 
