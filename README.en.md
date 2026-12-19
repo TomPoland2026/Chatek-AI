@@ -1,3 +1,7 @@
+# Appearance-only preview (stable 2.6 base)
+
+Only display colors, borders and message typography changed. No new tabs, listeners or functionality. Same Android version signature and application ID; Android version code increased, so a downgrade to previous APK needs a backup/uninstall.
+
 # Chatek AI — voice assistant
 
 > **Recommended stable version: Android 2.6 / Windows 1.0.** [Download stable release](https://github.com/TomPoland2026/Chatek-AI/releases/tag/v2.6-android).

@@ -1,3 +1,7 @@
+# Wersja próbna wyglądu na bazie 2.6
+
+Tylko kolory, obramowania i czytelność. Układ i funkcje bez zmian. [Pakiet testowy](https://github.com/TomPoland2026/Chatek-AI/releases/tag/v2.6.1-ui-preview). APK z oryginalnym podpisem, aktualizacja bez utraty ustawień; powrót do starszego APK może wymagać odinstalowania i utraty danych. [Wersja stabilna](https://github.com/TomPoland2026/Chatek-AI/releases/tag/v2.6-android).
+
 # Chatek AI
 
 > **Wersja stabilna (zalecana): Android 2.6 / Windows 1.0.** [Pobierz sprawdzone wydanie](https://github.com/TomPoland2026/Chatek-AI/releases/tag/v2.6-android).

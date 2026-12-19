@@ -1,3 +1,7 @@
+# Wariant odświeżonego wyglądu
+
+Wersja próbna wyglądu na bazie stabilnego wydania. Zmiany ograniczone do kolorów, obramowania i czytelności tekstu. Układ i funkcje bez zmian.
+
 # Chatek AI 2.6 — alarmy, GPS i nowe wyszukiwanie
 
 Aktualizacja: versionCode 17, aplikacja pl.chatek.ai.v17, ten sam podpis co wersja 2.5. Zainstaluj APK bez odinstalowywania poprzedniej wersji. Zachowano historię, lokalny model Vosk, ustawienia mikrofonu, imię i czas nasłuchu.
