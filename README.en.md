@@ -9,7 +9,7 @@ A Polish-language voice assistant for Android and Windows, with local speech rec
 - Android 2.6: background listening, alarms, timers, reminders, on-demand GPS and routes, nearby places, recipes, sports fixtures, events, films, TV, music, games, country and culture lookup.
 
 ## Installation
-- Android 8+ (API 26): open [android/](android/) in Android Studio with JDK 17 and Android SDK 35. Build a debug APK with the Gradle wrapper. A self-signed build may not update an existing signed installation. Download the Polish ASR model and grant microphone access. Background use requires starting the visible foreground service; exact alarms, notifications and location require the relevant permissions.
+- Android 8+ (API 26): download [Chatek_AI_2.6.apk](downloads/Chatek_AI_2.6.apk) or the [Android Studio ZIP](downloads/Chatek_AI_2.6_Android_Studio.zip). To build from source, open [android/](android/) in Android Studio with JDK 17 and Android SDK 35. Build a debug APK with the Gradle wrapper. A self-signed build may not update an existing signed installation. Download the Polish ASR model and grant microphone access. Background use requires starting the visible foreground service; exact alarms, notifications and location require the relevant permissions.
 - Windows 10/11 x64: download [Chatek_AI_Windows_1.0.zip](downloads/Chatek_AI_Windows_1.0.zip), fully extract it and start `START.bat`. Python 3.12, requirements and local Vosk model may be installed/downloaded on first run. Windows is not feature-identical to Android.
 - See the detailed [Android](android/README_PL.md) and [Windows](windows/PRZECZYTAJ_PL.txt) documentation.
 

@@ -8,10 +8,10 @@
 
 | Platforma | Wersja | Pakiet |
 | --- | --- | --- |
-| Android 8.0+ (API 26) | 2.6 | [Projekt Android Studio](android/) |
+| Android 8.0+ (API 26) | 2.6 | [APK 2.6](downloads/Chatek_AI_2.6.apk) · [Kod ZIP](downloads/Chatek_AI_2.6_Android_Studio.zip) |
 | Windows 10/11 x64 | 1.0 | [Chatek_AI_Windows_1.0.zip](downloads/Chatek_AI_Windows_1.0.zip) |
 
-Windows: wypakuj ZIP do folderu i uruchom `START.bat`. Launcher może poprosić o zgodę na instalację Python 3.12 i zależności. Android: do własnej kompilacji pobierz kod i otwórz folder `android/` w Android Studio (JDK 17 i Android SDK 35), lub uruchom `gradlew.bat assembleDebug`. Instalacje samodzielnie podpisane mogą nie aktualizować istniejącego APK.
+Windows: wypakuj ZIP do folderu i uruchom `START.bat`. Launcher może poprosić o zgodę na instalację Python 3.12 i zależności. Android: pobierz APK przez przycisk Download raw file na GitHubie. Wersja podpisana jak poprzednie aktualizacje Chatka; zweryfikuj sumę SHA-256 w [SHA256SUMS.txt](downloads/SHA256SUMS.txt). Do własnej kompilacji pobierz kod i otwórz folder `android/` w Android Studio (JDK 17 i Android SDK 35), lub uruchom `gradlew.bat assembleDebug`. Instalacje samodzielnie podpisane mogą nie aktualizować istniejącego APK.
 
 ## Co potrafi?
 

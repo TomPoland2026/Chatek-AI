@@ -1,1 +1,3 @@
+9a55cc50981aa89acaf69c86420c43d8b6ac959aebbff72583fd4da1fbbc1946  Chatek_AI_2.6_Android_Studio.zip
 8b715041b5c52774e16627926898dcf8a8a847b33b4e1e9511b086569cf555ad  Chatek_AI_Windows_1.0.zip
+e78ee3157f2baff33be05b285d697ae9c8c1e82245e1835fa9ed852ab86165e7  Chatek_AI_2.6.apk
